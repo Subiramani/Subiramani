@@ -13,12 +13,6 @@ Full-stack by work, blockchain by interest, architect by responsibility.
 - Plan systems for scale, reliability, and change
 - Prefer simple systems that are easy to maintain long term
 
-### 🔗 Blockchain Engineering
-- Write smart contracts that are safe, testable, and predictable
-- Work with ERC standards, multisig flows, and upgradeable patterns
-- Focus on token design and system trust, not just NFTs
-- Optimize with gas usage in mind
-
 ### 🌐 Full-Stack Development
 - Build clean frontend experiences backed by reliable APIs
 - Design authentication and authorization that does not break under pressure
@@ -28,6 +22,12 @@ Full-stack by work, blockchain by interest, architect by responsibility.
 - Containerize applications for consistency and control
 - Set up CI/CD to avoid manual deployment disasters
 - Deploy with reliability as a first requirement
+
+### 🔗 Blockchain Engineering
+- Write smart contracts that are safe, testable, and predictable
+- Work with ERC standards, multisig flows, and upgradeable patterns
+- Focus on token design and system trust, not just NFTs
+- Optimize with gas usage in mind
 
 ---
 
